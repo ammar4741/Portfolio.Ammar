@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" rx="36" fill="#0b080c"/>
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#d946ef"/>
+    </linearGradient>
+    <mask id="m">
+      <rect width="200" height="200" fill="black"/>
+      <polyline points="49,151 49,49 100,99 151,49 151,151" fill="none" stroke="white" stroke-width="12" stroke-linejoin="round"/>
+      <polyline points="71,151 100,37 129,151" fill="none" stroke="black" stroke-width="21" stroke-linejoin="round"/>
+      <polygon points="82,117 100,52 118,117" fill="black"/>
+    </mask>
+  </defs>
+  <rect width="200" height="200" fill="url(#g)" mask="url(#m)"/>
+  <polyline points="71,151 100,37 129,151" fill="none" stroke="url(#g)" stroke-width="11" stroke-linejoin="round"/>
+  <line x1="84" y1="117" x2="116" y2="117" stroke="url(#g)" stroke-width="6.5"/>
+</svg>
